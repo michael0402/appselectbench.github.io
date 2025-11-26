@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <meta name="description" content="A project homepage for AppSelectBench">
+  <meta property="og:title" content="AppSelectBench" />
+  <meta property="og:description" content="A project homepage for AppSelectBench" />
+  <meta property="og:url" content="" />
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <meta property="og:image" content="static/images/ico.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+
+  <meta name="twitter:title" content="AppSelectBench">
+  <meta name="twitter:description" content="A project homepage for AppSelectBench">
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+  <meta name="twitter:image" content="static/images/ico.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Keywords for your paper to be indexed by-->
+  <meta name="keywords" content="Application-Level Tool Selection Benchmark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>AppSelectBench</title>
+  <link rel="icon" type="image/x-icon" href="static/favicon.ico">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+
+<body>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">AppSelectBench: Application-Level Tool Selection Benchmark</h1>
+            <div class="is-size-5 publication-authors">
+              <!-- Paper authors -->
+              <span class="author-block">Tianyi Chen<sup>*</sup>,</span>
+              <span class="author-block">Michael Solodko<sup>*</sup>,</span>
+              <span class="author-block">Sen Wang,</span>
+              <span class="author-block">Jongwoo Ko,</span>
+              <span class="author-block">Junheng Hao,</span>
+              <span class="author-block">Colby Banbury,</span>
+              <span class="author-block">Sara Abdali,</span>
+              <span class="author-block">Saeed Amizadeh,</span>
+              <span class="author-block">Qing Xiao,</span>
+              <span class="author-block">Yinheng Li,</span>
+              <span class="author-block">Tianyu Ding,</span>
+              <span class="author-block">Kamran Ghasedi Dizaji,</span>
+              <span class="author-block">Suzhen Zheng,</span>
+              <span class="author-block">Hao Fan,</span>
+              <span class="author-block">Justin Wagle,</span>
+              <span class="author-block">Pashmina Cameron,</span>
+              <span class="author-block">Kazuhito Koishida</span>
+            </div>
+            <div class="is-size-6 has-text-grey">* Equal Contribution</div>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block"><strong>Microsoft</strong> <br>November 2025</span>
+              <!-- <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span> -->
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <!-- Github link -->
+                <span class="link-block">
+                  <a href="https://github.com/microsoft/appselectbench" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>GitHub</span>
+                  </a>
+                </span>
+
+                <!-- ArXiv abstract Link -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2507.23779" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                    </span>
+                    <span>arXiv</span>
+                  </a>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Teaser video-->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <!-- <video poster="" id="tree" autoplay controls muted loop height="100%">
+          <source src="static/videos/banner_video.mp4" type="video/mp4">
+        </video> -->
+        <img src="static/images/overview_1.png" alt="" />
+        <!-- <h2 class="subtitle has-text-centered">
+          The AppSelectBench framework includes three core stages: (1) a multi-step generation pipeline producing over 100k realistic tasks; (2) a parallelized tool-selection core where multiple LLMs are tested against various protocols; and (3) the resulting in-depth performance analysis.
+        </h2> -->
+      </div>
+    </div>
+  </section>
+  <!-- End teaser video -->
+
+  <!-- Paper abstract -->
+  <section class="section hero is-light">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+            <div class="content has-text-justified">
+              <p>
+                Computer Using Agents (CUAs) increasingly rely on external tools to execute complex, realistic tasks, and for CUAs to operate effectively, <i>application selection</i>—deciding which application to use before invoking fine-grained tools such as APIs—is foundational to initializing the correct environment, avoiding orchestration confusion, and focusing on the relevant context. However, existing benchmarks primarily test fine-grained API selection, leaving open the question of whether models can reason across and choose between different applications. To address this gap, we introduce AppSelectBench, a comprehensive benchmark for evaluating application selection in CUAs that combines a novel user-task generation pipeline producing realistic, diverse, and semantically grounded user intents at scale with unified evaluation protocols spanning random, heuristic, zero-shot, few-shot, and retrieval-augmented settings. AppSelectBench covers one hundred widely used desktop applications, includes more than one hundred thousand realistic tasks, and through extensive experiments across both closed-source and open-source large language models reveals systematic strengths and weaknesses in inter-application reasoning, showing that even the most capable models still struggle to make consistent application choices. These findings establish AppSelectBench as a foundation for studying and advancing application-level reasoning—an essential yet underexplored capability of intelligent CUAs.
+              </p>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End paper abstract -->
+
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <h2 class="title is-3 has-text mt-5">Application Coverage</h2>
+        <p class="has-text">
+          To ensure fairness and representativeness in evaluation, we systematically curate a diverse set of applications that
+          span the spectrum of everyday computer use. Applications are grouped into twelve high-level categories that reflect
+          distinct modes of human–computer interaction.
+        </p>
+        <div class="columns is-variable is-5 is-vcentered">
+          <div class="column">
+            <figure class="image">
+              <img src="static/images/app_domain_table.png" alt="App domain table" />
+            </figure>
+          </div>
+          <div class="column">
+            <figure class="image">
+              <img src="static/images/app_domain.png" alt="App domain wheel" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <h2 class="title is-3 has-text mt-5">User Task Generation</h2>
+        <p class="has-text">
+          In our user-task generation pipeline, we proceed in four stages. First, we curate an application-specific atomic task database with explicit argument schemas. Second, a composition engine samples and composes these primitives into higher-level workflows. Third, an argument generator instantiates realistic values to con-cretize the abstract workflows. Finally, an instruction narrator synthesizes natural-language user-task instructions byintegrating step-wise and atomic-task descriptions, yielding fluent and realistic prompts
+        </p>
+        <div class="columns is-variable is-5 is-vcentered">
+          <div class="column">
+            <figure class="image">
+              <img src="static/images/user_task_generation_overview.png" alt="User task generation overview" />
+            </figure>
+          </div>
+        </div>
+        <p class="has-text">
+          An LLM rephrasing module refines the resulting text, paraphrasing it into fluent, contextually coherent, and user-friendly language. This two-stage realism enhancement, i.e., step-wise drop-out followed by LLM rephrasing, bridges the gap between compositional task generation and realistic natural-language instructions
+        </p>
+        <div class="columns is-variable is-5 is-vcentered">
+          <div class="column">
+            <figure class="image">
+              <img src="static/images/instruction_narrator.png" alt="Instruction narrator" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <h2 class="title is-3 has-text mt-5">Experimental Results</h2>
+        <p>
+
+          We present a comprehensive evaluation of AppSelectBench, encompassing both the process and quality of synthe-sized user tasks and the performance of different evaluation protocols on application-level tool selection. Our experiments provide an integrated view of data quality and model behavior, establishing a reliable foundation for future research on application-level reasoning and its role in advancing computer-using agents.
+        </p>
+        <div class="item center has-text-centered">
+          <!-- Your image here -->
+          <figure class="image is-inline-block">
+            <img src="static/images/accuracy_results.png" alt="" />
+          </figure>
+          <h2 class="subtitle has-text-centered">
+            Accuracy results across all application categories.
+          </h2>
+        </div>
+        <div class="item">
+          <!-- Your image here -->
+          <img src="static/images/accuracy_grouped_bars.png" alt="" />
+          <h2 class="subtitle has-text-centered">
+            Overall application-selection accuracy for baselines and LLMs under zero-shot, few-shot, and retrieval-augmented selection
+          </h2>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+ 
+
+
+  <!--BibTex citation -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>
+@article{chen2025appselectbench,
+  title={AppSelectBench: Application-Level Tool Selection Benchmark},
+  author={Chen, Tianyi and Solodko, Michael and Wang, Sen and Ko, Jongwoo and Hao, Junheng and Banbury, Colby and Abdali, Sara and Amizadeh, Saeed and Xiao, Qing and Li, Yinheng and Ding, Tianyu and Dizaji, Kamran Ghasedi and Zheng, Suzhen and Fan, Hao and Wagle, Justin and Cameron, Pashmina and Koishida, Kazuhito},
+  journal={arXiv preprint arXiv:2507.23779},
+  year={2025}
+}
+</code></pre>
+    </div>
+  </section>
+  <!--End BibTex citation -->
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+
+            <p>
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template"
+                target="_blank">Academic Project Page Template</a> which was adopted from the <a
+                href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              You are free to borrow the source code of this website, we just ask that you link back to this page in the
+              footer. <br> This website is licensed under a <a rel="license"
+                href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+                Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Statcounter tracking code -->
+
+  <!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+  <!-- End of Statcounter Code -->
+
+</body>
+
+</html>
